@@ -6618,6 +6618,13 @@
       "disruption": null
     },
     {
+      "artifact-id": "Schleupen.CS.PI.AIF.Nummernkreise.NummernkreisActivityService_3.2",
+      "successor": null,
+      "discontinuation-version": null,
+      "discontinuation-date": "2026-11-27",
+      "disruption": null
+    },
+    {
       "artifact-id": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.EntityService_3.2",
       "successor": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.EntityService_3.3",
       "discontinuation-version": "SV26",
