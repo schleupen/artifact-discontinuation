@@ -803,6 +803,22 @@
       "disruption": null
     },
     {
+      "artifact-id": "Schleupen.CS.ars.clr.Stammdatenprozessbuendel.StammdatenprozessbuendelQueryService_3.7",
+      "successor": "Schleupen.CS.ars.clr.Stammdatenprozessbuendel.StammdatenprozessbuendelQueryService_3.8",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-13",
+      "disruption": null
+    },
+    {
+      "artifact-id": "Schleupen.CS.ars.clr.Stammdatenprozessbuendel.StammdatenprozessbuendelQueryService_3.8",
+      "successor": "Schleupen.CS.ars.clr.Stammdatenprozessbuendel.StammdatenprozessbuendelQueryService_3.9",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-13",
+      "disruption": null
+    },
+    {
       "artifact-id": "Schleupen.CS.ars.clr.Stammdatenprozessbuendel.Strom.AenderungDatenDerMeLoAlsLFVomMSBAnlegenActivityService_3.1",
       "successor": "Schleupen.CS.ars.clr.Stammdatenprozessbuendel.Strom.AenderungDatenDerMeLoAlsLFVomMSBAnlegenActivityService_3.2",
       "discontinuation-version": "SV27",
@@ -819,11 +835,27 @@
       "disruption": null
     },
     {
+      "artifact-id": "Schleupen.CS.ars.clr.Stammdatenprozessbuendel.Strom.BestaetigungAnmeldVerbMaLoAlsLFVomNBBereinigenActivityService_3.0",
+      "successor": null,
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-18",
+      "disruption": null
+    },
+    {
       "artifact-id": "Schleupen.CS.ars.clr.Stammdatenprozessbuendel.Strom.BestellungAenderungJVPBeauftragtEventService_3.0",
       "successor": "Schleupen.CS.ars.clr.Stammdatenprozessbuendel.Strom.BestellungAenderungJVPBeauftragtEventService_3.1",
       "discontinuation-version": "WV27",
       "discontinuation-date": null,
       "obsolete-since": "2026-12-08",
+      "disruption": null
+    },
+    {
+      "artifact-id": "Schleupen.CS.big.rep.rai.ReportingauftragStartenProcessService_3.4",
+      "successor": null,
+      "discontinuation-version": null,
+      "discontinuation-date": "2027-06-13",
+      "obsolete-since": "2024-05-16",
       "disruption": null
     },
     {
@@ -1000,6 +1032,30 @@
       "discontinuation-version": "SV27",
       "discontinuation-date": null,
       "obsolete-since": "2026-08-10",
+      "disruption": null
+    },
+    {
+      "artifact-id": "Schleupen.CS.FW.REB.Eingangsrechnungen.QueryService_3.18",
+      "successor": "Schleupen.CS.FW.REB.Eingangsrechnungen.QueryService_3.19",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-15",
+      "disruption": null
+    },
+    {
+      "artifact-id": "Schleupen.CS.FW.REB.Eingangsrechnungen.QueryService_3.19",
+      "successor": "Schleupen.CS.FW.REB.Eingangsrechnungen.QueryService_3.20",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-15",
+      "disruption": null
+    },
+    {
+      "artifact-id": "Schleupen.CS.FW.REB.Eingangsrechnungen.QueryService_3.20",
+      "successor": "Schleupen.CS.FW.REB.Eingangsrechnungen.QueryService_3.21",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-15",
       "disruption": null
     },
     {
@@ -1427,6 +1483,14 @@
       "disruption": null
     },
     {
+      "artifact-id": "Schleupen.CS.nnv.nnm.nnv.NetznutzungVertragVerwaltenActivityService_3.4",
+      "successor": "Schleupen.CS.nnv.nnm.nnv.NetznutzungVertragVerwaltenActivityService_3.5",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-16",
+      "disruption": null
+    },
+    {
       "artifact-id": "Schleupen.CS.PI.AIF.Mails.MailConfigurationActivityService_3.3",
       "successor": null,
       "discontinuation-version": "HV27",
@@ -1435,11 +1499,43 @@
       "disruption": null
     },
     {
+      "artifact-id": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.AggregatingEntityService_3.0",
+      "successor": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.AggregatingEntityService_3.1",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-17",
+      "disruption": null
+    },
+    {
       "artifact-id": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.EntityService_3.4",
       "successor": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.EntityService_3.5",
       "discontinuation-version": "HV27",
       "discontinuation-date": null,
       "obsolete-since": "2026-08-21",
+      "disruption": null
+    },
+    {
+      "artifact-id": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.EntityService_3.5",
+      "successor": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.EntityService_3.6",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-17",
+      "disruption": null
+    },
+    {
+      "artifact-id": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.PostboxConfigurationAggregatingQueryService_3.0",
+      "successor": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.PostboxConfigurationAggregatingQueryService_3.1",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-17",
+      "disruption": null
+    },
+    {
+      "artifact-id": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.TestConnectionActivityService_3.0",
+      "successor": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.TestConnectionActivityService_3.1",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-17",
       "disruption": null
     },
     {
@@ -1608,6 +1704,14 @@
       "discontinuation-version": "SV27",
       "discontinuation-date": null,
       "obsolete-since": "2026-08-13",
+      "disruption": null
+    },
+    {
+      "artifact-id": "Schleupen.CS.VA.RWS.Tarifstufe.EntityService_3.0",
+      "successor": null,
+      "discontinuation-version": null,
+      "discontinuation-date": "2027-06-15",
+      "obsolete-since": "2024-05-16",
       "disruption": null
     }
   ]
