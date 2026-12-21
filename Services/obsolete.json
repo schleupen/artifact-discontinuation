@@ -894,7 +894,7 @@
       "artifact-id": "Schleupen.CS.EEG.EEG.Auftraege.VerarbeitenActivityService_3.1",
       "successor": null,
       "discontinuation-version": null,
-      "discontinuation-date": "2026-12-19",
+      "discontinuation-date": "2027-06-19",
       "obsolete-since": "2024-05-16",
       "disruption": null
     },
@@ -1499,43 +1499,11 @@
       "disruption": null
     },
     {
-      "artifact-id": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.AggregatingEntityService_3.0",
-      "successor": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.AggregatingEntityService_3.1",
-      "discontinuation-version": "WV27",
-      "discontinuation-date": null,
-      "obsolete-since": "2026-12-17",
-      "disruption": null
-    },
-    {
       "artifact-id": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.EntityService_3.4",
       "successor": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.EntityService_3.5",
       "discontinuation-version": "HV27",
       "discontinuation-date": null,
       "obsolete-since": "2026-08-21",
-      "disruption": null
-    },
-    {
-      "artifact-id": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.EntityService_3.5",
-      "successor": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.EntityService_3.6",
-      "discontinuation-version": "WV27",
-      "discontinuation-date": null,
-      "obsolete-since": "2026-12-17",
-      "disruption": null
-    },
-    {
-      "artifact-id": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.PostboxConfigurationAggregatingQueryService_3.0",
-      "successor": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.PostboxConfigurationAggregatingQueryService_3.1",
-      "discontinuation-version": "WV27",
-      "discontinuation-date": null,
-      "obsolete-since": "2026-12-17",
-      "disruption": null
-    },
-    {
-      "artifact-id": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.TestConnectionActivityService_3.0",
-      "successor": "Schleupen.CS.PI.AIF.Postbox.PostboxConfigurations.TestConnectionActivityService_3.1",
-      "discontinuation-version": "WV27",
-      "discontinuation-date": null,
-      "obsolete-since": "2026-12-17",
       "disruption": null
     },
     {
