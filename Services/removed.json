@@ -3685,6 +3685,13 @@
       "disruption": null
     },
     {
+      "artifact-id": "Schleupen.CS.EEG.EEG.Auftraege.VerarbeitenActivityService_3.1",
+      "successor": null,
+      "discontinuation-version": null,
+      "discontinuation-date": "2026-12-19",
+      "disruption": null
+    },
+    {
       "artifact-id": "Schleupen.CS.EEG.EEG.Auftraege.VerwaltenActivityService_3.1",
       "successor": "Schleupen.CS.EEG.EEG.Auftraege.VerwaltenActivityService_3.2",
       "discontinuation-version": "WV25",
