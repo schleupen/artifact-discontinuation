@@ -156,10 +156,10 @@
     },
     {
       "artifact-id": "Schleupen.CS.AP.BIL.Rechnungsdaten.InvoiceRechnungKopfdatenQueryService_3.1",
-      "successor": null,
-      "discontinuation-version": null,
-      "discontinuation-date": "2026-12-27",
-      "obsolete-since": "2024-05-16",
+      "successor": "Schleupen.CS.AP.BIL.Rechnungsdaten.InvoiceRechnungKopfdatenQueryService_3.3",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-23",
       "disruption": null
     },
     {
@@ -171,19 +171,19 @@
       "disruption": null
     },
     {
-      "artifact-id": "Schleupen.CS.AP.BIL.Rechnungsdaten.InvoiceRechnungQueryService_3.1",
-      "successor": null,
-      "discontinuation-version": null,
-      "discontinuation-date": "2027-01-16",
-      "obsolete-since": "2024-05-16",
-      "disruption": null
-    },
-    {
       "artifact-id": "Schleupen.CS.AP.BIL.Rechnungsdaten.InvoiceRechnungQueryService_3.2",
       "successor": "Schleupen.CS.AP.BIL.Rechnungsdaten.InvoiceRechnungQueryService_3.3",
       "discontinuation-version": "SV27",
       "discontinuation-date": null,
       "obsolete-since": "2026-08-10",
+      "disruption": null
+    },
+    {
+      "artifact-id": "Schleupen.CS.AP.BIL.Rechnungsdaten.InvoiceRechnungQueryService_3.3",
+      "successor": "Schleupen.CS.AP.BIL.Rechnungsdaten.InvoiceRechnungQueryService_3.4",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-22",
       "disruption": null
     },
     {
@@ -772,26 +772,26 @@
     },
     {
       "artifact-id": "Schleupen.CS.AP.VTM.Vertragsbausteine.EntityService_3.53",
-      "successor": null,
-      "discontinuation-version": null,
-      "discontinuation-date": "2027-05-22",
-      "obsolete-since": "2024-05-16",
+      "successor": "Schleupen.CS.AP.VTM.Vertragsbausteine.EntityService_3.54",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-23",
       "disruption": null
     },
     {
       "artifact-id": "Schleupen.CS.AP.VTM.Vertragsbausteine.QueryService_3.52",
-      "successor": null,
-      "discontinuation-version": null,
-      "discontinuation-date": "2027-05-22",
-      "obsolete-since": "2024-05-16",
+      "successor": "Schleupen.CS.AP.VTM.Vertragsbausteine.QueryService_3.53",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-23",
       "disruption": null
     },
     {
       "artifact-id": "Schleupen.CS.AP.VTM.Vertragsbausteine.VertragsbausteinVerwaltenActivityService_3.53",
-      "successor": null,
-      "discontinuation-version": null,
-      "discontinuation-date": "2027-05-22",
-      "obsolete-since": "2024-05-16",
+      "successor": "Schleupen.CS.AP.VTM.Vertragsbausteine.VertragsbausteinVerwaltenActivityService_3.54",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-23",
       "disruption": null
     },
     {
@@ -860,10 +860,10 @@
     },
     {
       "artifact-id": "Schleupen.CS.CRM.CRM.Preisanpassungen.Importe.ImportierteDateiValidierenActivityService_3.1",
-      "successor": null,
-      "discontinuation-version": null,
-      "discontinuation-date": "2027-04-14",
-      "obsolete-since": "2024-05-16",
+      "successor": "Schleupen.CS.CRM.CRM.Preisanpassungen.Importe.ImportierteDateiValidierenActivityService_3.2",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-22",
       "disruption": null
     },
     {
@@ -888,14 +888,6 @@
       "discontinuation-version": "SV27",
       "discontinuation-date": null,
       "obsolete-since": "2026-05-29",
-      "disruption": null
-    },
-    {
-      "artifact-id": "Schleupen.CS.EEG.EEG.Auftraege.VerarbeitenActivityService_3.1",
-      "successor": null,
-      "discontinuation-version": null,
-      "discontinuation-date": "2027-06-19",
-      "obsolete-since": "2024-05-16",
       "disruption": null
     },
     {
@@ -960,6 +952,14 @@
       "discontinuation-version": "HV27",
       "discontinuation-date": null,
       "obsolete-since": "2026-10-19",
+      "disruption": null
+    },
+    {
+      "artifact-id": "Schleupen.CS.FW.NBP.Geschaeftsvorfallbelege.EinzelbelegeAnnehmenActivityService_3.13",
+      "successor": "Schleupen.CS.FW.NBP.Geschaeftsvorfallbelege.EinzelbelegeAnnehmenActivityService_3.14",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-23",
       "disruption": null
     },
     {
@@ -1628,18 +1628,18 @@
     },
     {
       "artifact-id": "Schleupen.CS.VA.PBV.Abrechnung.RechnungspositionenBildenActivityService_3.12",
-      "successor": null,
-      "discontinuation-version": null,
-      "discontinuation-date": "2027-05-22",
-      "obsolete-since": "2024-05-16",
+      "successor": "Schleupen.CS.VA.PBV.Abrechnung.RechnungspositionenBildenActivityService_3.13",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-23",
       "disruption": null
     },
     {
       "artifact-id": "Schleupen.CS.VA.PBV.Abrechnung.TeilrechnungPersistierenActivityServiceActivityService_3.3",
-      "successor": null,
-      "discontinuation-version": null,
-      "discontinuation-date": "2027-05-22",
-      "obsolete-since": "2024-05-16",
+      "successor": "Schleupen.CS.VA.PBV.Abrechnung.TeilrechnungPersistierenActivityServiceActivityService_3.4",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-23",
       "disruption": null
     },
     {
@@ -1675,11 +1675,35 @@
       "disruption": null
     },
     {
+      "artifact-id": "Schleupen.CS.VA.RWS.Tarifstufe.CreatedEventService_3.0",
+      "successor": "Schleupen.CS.VA.RWS.Tarifstufen.CreatedEventService_3.1",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-21",
+      "disruption": null
+    },
+    {
+      "artifact-id": "Schleupen.CS.VA.RWS.Tarifstufe.DeletedEventService_3.0",
+      "successor": "Schleupen.CS.VA.RWS.Tarifstufen.DeletedEventService_3.1",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-21",
+      "disruption": null
+    },
+    {
       "artifact-id": "Schleupen.CS.VA.RWS.Tarifstufe.EntityService_3.0",
-      "successor": null,
-      "discontinuation-version": null,
-      "discontinuation-date": "2027-06-15",
-      "obsolete-since": "2024-05-16",
+      "successor": "Schleupen.CS.VA.RWS.Tarifstufen.EntityService_3.1",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-21",
+      "disruption": null
+    },
+    {
+      "artifact-id": "Schleupen.CS.VA.RWS.Tarifstufe.UpdatedEventService_3.0",
+      "successor": "Schleupen.CS.VA.RWS.Tarifstufen.UpdatedEventService_3.1",
+      "discontinuation-version": "WV27",
+      "discontinuation-date": null,
+      "obsolete-since": "2026-12-21",
       "disruption": null
     }
   ]
